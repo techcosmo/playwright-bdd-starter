@@ -18,7 +18,14 @@ Layered web test automation architecture with Gherkin scenarios in Spanish.
 | `src/data/csv` | Datos de prueba / Test data |
 
 Cadena de dependencias / Dependency chain:
-`feature -> step -> flow -> component -> Playwright`
+
+```mermaid
+flowchart LR
+  A[Feature<br/>Gherkin] --> B[Steps<br/>solo delegan]
+  B --> C[Flows<br/>procesos de negocio]
+  C --> D[Components<br/>selectores y acciones]
+  D --> E[Playwright]
+```
 
 ## Requisitos / Requirements
 
