@@ -43,3 +43,7 @@ npm run test:smoke
 
 El sitio de pruebas es la demo pública https://www.saucedemo.com.
 The target site is the public demo https://www.saucedemo.com.
+
+## Autor / Author
+
+Creado por / Created by [TechCosmo](https://techcosmo.es)
